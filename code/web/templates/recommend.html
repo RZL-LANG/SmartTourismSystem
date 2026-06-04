@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能推荐 - 智慧旅游推荐系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- 导航栏 -->
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="brand-icon">🌿</span>
+                <span class="brand-text">智慧旅游推荐系统</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">首页</a></li>
+                <li><a href="/recommend" class="active">智能推荐</a></li>
+                <li><a href="/evaluation">算法评估</a></li>
+                <li><a href="/attractions">景点大全</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero">
+            <h2>🎯 智能景点推荐</h2>
+            <p>选择用户和算法，获取个性化推荐</p>
+        </div>
+
+        {% if show_form %}
+        <div class="form-container">
+            <h2>📋 推荐设置</h2>
+            <form method="POST">
+                <div class="form-group">
+                    <label>👤 选择用户</label>
+                    <select name="user_id" required>
+                        <option value="">-- 请选择用户 --</option>
+                        {% for user in user_list %}
+                        <option value="{{ user }}">{{ user }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>🔧 推荐算法</label>
+                    <div class="algo-options">
+                        {% for key, algo in algorithms.items() %}
+                        <label class="algo-option">
+                            <input type="radio" name="algorithm" value="{{ key }}" {% if selected_algorithm == key %}checked{% endif %}>
+                            <div class="algo-card-select">
+                                <div class="algo-icon-lg">{{ algo.icon }}</div>
+                                <div class="algo-name">{{ algo.name }}</div>
+                                <div class="algo-desc">{{ algo.description }}</div>
+                            </div>
+                        </label>
+                        {% endfor %}
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>📊 推荐数量</label>
+                    <input type="number" name="n" value="10" min="1" max="20">
+                </div>
+
+                <div style="text-align: center;">
+                    <button type="submit" class="btn btn-primary">✨ 开始推荐</button>
+                </div>
+            </form>
+        </div>
+        {% endif %}
+
+        {% if error_message %}
+        <div class="error-message">
+            ⚠️ {{ error_message }}
+        </div>
+        {% endif %}
+
+        {% if show_results and recommendations %}
+        <div class="results-container">
+            <div class="result-header">
+                <h2>📋 推荐结果</h2>
+                <div class="selected-algo-info">
+                    <span>{{ algorithms[selected_algorithm].icon }}</span>
+                    <span>{{ algorithms[selected_algorithm].name }}</span>
+                </div>
+            </div>
+
+            <div class="user-badge">
+                <span>👤 用户：{{ user_id }}</span>
+                {% if user_info %}
+                <span>🎂 {{ user_info.age }}岁</span>
+                <span>❤️ 偏好：{{ user_info.preference_type }}</span>
+                <span>💰 预算：{{ user_info.travel_budget }}元</span>
+                {% endif %}
+            </div>
+
+            <div class="recommendations-list">
+                {% for rec in recommendations %}
+                <div class="recommendation-card">
+                    <div class="rank-number">{{ loop.index }}</div>
+                    <div class="rec-content">
+                        <h3>
+                            {{ rec.name }}
+                            <span class="method-badge">{{ rec.method }}</span>
+                            {% if rec.match_percentage %}
+                            <span class="match-badge">匹配度 {{ rec.match_percentage }}%</span>
+                            {% endif %}
+                        </h3>
+                        <div class="rec-meta">
+                            <span>📍 {{ rec.city }}</span>
+                            <span>🏷️ {{ rec.type_clean }}</span>
+                            <span>💰 {{ rec.price_level }}</span>
+                        </div>
+                        <div class="rec-scores">
+                            <span class="rating">⭐ 评分：{{ rec.rating }}</span>
+                            <span>🎯 得分：{{ "%.2f"|format(rec.score) }}</span>
+                        </div>
+                        <div class="rec-explanation">
+                            💡 {{ rec.explanation }}
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div style="text-align: center; margin-top: 28px;">
+                <a href="/recommend" class="btn btn-secondary">🔄 重新选择</a>
+            </div>
+        </div>
+        {% endif %}
+
+        <footer>
+            <p>🌿 智慧旅游推荐系统 | 基于协同过滤 + 内容分析的混合推荐</p>
+        </footer>
+    </div>
+</body>
+</html>

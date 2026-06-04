@@ -1,0 +1,57 @@
+{
+  "0": {
+    "size": 14,
+    "avg_age": 22.642857142857142,
+    "avg_budget": 4214.285714285715,
+    "avg_rating": 3.684999999999999,
+    "top_preferences": [
+      "城市体验",
+      "现代建筑"
+    ],
+    "description": "Young travelers (age <30)"
+  },
+  "1": {
+    "size": 22,
+    "avg_age": 32.40909090909091,
+    "avg_budget": 3136.3636363636365,
+    "avg_rating": 3.915909090909091,
+    "top_preferences": [
+      "自然风光",
+      "历史文化"
+    ],
+    "description": "Middle-aged travelers (age 30-45)"
+  },
+  "2": {
+    "size": 26,
+    "avg_age": 44.34615384615385,
+    "avg_budget": 3307.6923076923076,
+    "avg_rating": 4.008461538461538,
+    "top_preferences": [
+      "自然风光",
+      "历史文化"
+    ],
+    "description": "Middle-aged travelers (age 30-45)"
+  },
+  "3": {
+    "size": 22,
+    "avg_age": 35.63636363636363,
+    "avg_budget": 9545.454545454546,
+    "avg_rating": 3.857727272727274,
+    "top_preferences": [
+      "自然风光",
+      "历史文化"
+    ],
+    "description": "Middle-aged travelers (age 30-45)"
+  },
+  "4": {
+    "size": 16,
+    "avg_age": 32.8125,
+    "avg_budget": 4625.0,
+    "avg_rating": 3.35875,
+    "top_preferences": [
+      "娱乐休闲",
+      "现代建筑"
+    ],
+    "description": "Middle-aged travelers (age 30-45)"
+  }
+}

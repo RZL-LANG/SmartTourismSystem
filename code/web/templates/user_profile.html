@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>用户画像 - 智慧旅游推荐系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</head>
+<body>
+    <div class="container">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="brand-icon">🏖️</span>
+                <span class="brand-text">智慧旅游推荐系统</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">首页</a></li>
+                <li><a href="/recommend">智能推荐</a></li>
+                <li><a href="/evaluation">算法评估</a></li>
+                <li><a href="/attractions">景点大全</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-header">
+            <h1>👤 用户画像</h1>
+            <p>{{ user.user_id }} 的详细画像信息</p>
+        </div>
+
+        <div class="profile-container">
+            <div class="profile-card">
+                <h2>基本信息</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">用户ID：</span>
+                        <span class="info-value">{{ user.user_id }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">年龄：</span>
+                        <span class="info-value">{{ user.age }}岁</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">性别：</span>
+                        <span class="info-value">{{ user.gender }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">所在城市：</span>
+                        <span class="info-value">{{ user.city }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">职业：</span>
+                        <span class="info-value">{{ user.occupation }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">偏好类型：</span>
+                        <span class="info-value">{{ user.preference_type }}</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">旅游预算：</span>
+                        <span class="info-value">{{ user.travel_budget }}元</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">旅游频率：</span>
+                        <span class="info-value">{{ user.travel_frequency }}</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="stats-card">
+                <h2>行为统计</h2>
+                <div class="stats-grid-small">
+                    <div class="stat-item">
+                        <div class="stat-number">{{ total_ratings }}</div>
+                        <div class="stat-label">评分数量</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">{{ "%.1f"|format(avg_rating) }}</div>
+                        <div class="stat-label">平均评分</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ratings-card">
+                <h2>历史评分</h2>
+                {% if rated_attractions %}
+                <div class="ratings-list">
+                    <table class="ratings-table">
+                        <thead>
+                            <tr>
+                                <th>景点名称</th>
+                                <th>类型</th>
+                                <th>评分</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for item in rated_attractions %}
+                            <tr>
+                                <td>{{ item.name }}</td>
+                                <td>{{ item.type }}</td>
+                                <td><span class="rating-star">⭐ {{ item.rating }}</span></td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <p>暂无评分记录</p>
+                {% endif %}
+            </div>
+
+            <div class="action-card">
+                <a href="/recommend" class="btn btn-primary">获取个性化推荐</a>
+                <a href="/" class="btn btn-secondary">返回首页</a>
+            </div>
+        </div>
+
+        <footer>
+            <p>智慧旅游推荐系统 | 基于用户画像的个性化推荐</p>
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ attraction.name }} - 景点详情 | 智慧旅游推荐系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .detail-container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: white;
+            padding: 8px 20px;
+            border-radius: 40px;
+            text-decoration: none;
+            color: #0d9488;
+            font-size: 14px;
+            font-weight: 500;
+            margin-bottom: 24px;
+            transition: all 0.2s;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        .back-link:hover {
+            transform: translateX(-4px);
+            background: #f0fdf4;
+        }
+
+        .detail-main {
+            background: white;
+            border-radius: 28px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            margin-bottom: 28px;
+        }
+
+        .detail-header {
+            background: linear-gradient(135deg, #0d9488, #14b8a6);
+            padding: 40px 32px;
+            color: white;
+        }
+
+        .detail-header h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .detail-header .subtitle {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 1px;
+            background: #e2e8f0;
+        }
+
+        .info-item {
+            background: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .info-icon {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .info-label {
+            font-size: 12px;
+            color: #888;
+            margin-bottom: 4px;
+        }
+
+        .info-value {
+            font-size: 18px;
+            font-weight: 700;
+            color: #0d9488;
+        }
+
+        .detail-section {
+            padding: 28px 32px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .detail-section:last-child {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-title::before {
+            content: "";
+            width: 4px;
+            height: 20px;
+            background: #0d9488;
+            border-radius: 4px;
+        }
+
+        .description-text {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .tags-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tag {
+            background: #f0fdf4;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-size: 13px;
+            color: #0d9488;
+            transition: all 0.2s;
+        }
+
+        .tag:hover {
+            background: #0d9488;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .rating-card {
+            background: linear-gradient(135deg, #fef3c7, #fffbeb);
+            border-radius: 20px;
+            padding: 24px;
+            margin: 20px 32px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .rating-item {
+            text-align: center;
+        }
+
+        .rating-score {
+            font-size: 36px;
+            font-weight: 700;
+            color: #d97706;
+        }
+
+        .rating-label {
+            font-size: 12px;
+            color: #92400e;
+            margin-top: 4px;
+        }
+
+        .stars {
+            color: #fbbf24;
+            font-size: 20px;
+            letter-spacing: 2px;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            padding: 24px 32px 32px;
+            flex-wrap: wrap;
+        }
+
+        .btn-large {
+            padding: 14px 32px;
+            font-size: 15px;
+        }
+
+        .btn-outline-green {
+            background: transparent;
+            border: 2px solid #0d9488;
+            color: #0d9488;
+        }
+
+        .btn-outline-green:hover {
+            background: #0d9488;
+            color: white;
+        }
+
+        footer {
+            text-align: center;
+            padding: 32px 20px;
+            color: #888;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            .info-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .detail-header {
+                padding: 28px 20px;
+            }
+
+            .detail-header h1 {
+                font-size: 24px;
+            }
+
+            .detail-section {
+                padding: 20px;
+            }
+
+            .rating-card {
+                margin: 16px 20px;
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container detail-container">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="brand-icon">🌿</span>
+                <span class="brand-text">智慧旅游推荐系统</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">首页</a></li>
+                <li><a href="/recommend">智能推荐</a></li>
+                <li><a href="/evaluation">算法评估</a></li>
+                <li><a href="/attractions" class="active">景点大全</a></li>
+            </ul>
+        </nav>
+
+        <a href="/attractions" class="back-link">
+            ← 返回景点列表
+        </a>
+
+        <div class="detail-main">
+            <div class="detail-header">
+                <h1>{{ attraction.name }}</h1>
+                <div class="subtitle">
+                    <span>📍 {{ attraction.city }}</span>
+                    <span>🏷️ {{ attraction.type_clean }}</span>
+                </div>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <div class="info-icon">⭐</div>
+                    <div class="info-label">综合评分</div>
+                    <div class="info-value">{{ attraction.rating }}/5.0</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">💰</div>
+                    <div class="info-label">价格等级</div>
+                    <div class="info-value">{{ attraction.price_level }}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📊</div>
+                    <div class="info-label">热度指数</div>
+                    <div class="info-value">{{ "%.2f"|format(attraction.popularity_score) }}</div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">🏛️</div>
+                    <div class="info-label">景点类型</div>
+                    <div class="info-value">{{ attraction.type_clean }}</div>
+                </div>
+            </div>
+
+            <div class="rating-card">
+                <div class="rating-item">
+                    <div class="rating-score">{{ attraction.rating }}</div>
+                    <div class="rating-label">用户评分</div>
+                </div>
+                <div class="rating-item">
+                    <div class="stars">
+                        {% set full_stars = (attraction.rating)|int %}
+                        {% for i in range(full_stars) %}★{% endfor %}
+                        {% for i in range(5 - full_stars) %}☆{% endfor %}
+                    </div>
+                    <div class="rating-label">满分5星</div>
+                </div>
+                <div class="rating-item">
+                    <div class="rating-score">{{ "%.0f"|format(attraction.popularity_score * 20) }}%</div>
+                    <div class="rating-label">推荐度</div>
+                </div>
+            </div>
+
+            <div class="detail-section">
+                <div class="section-title">
+                    <span>📝 景点介绍</span>
+                </div>
+                <div class="description-text">
+                    {{ attraction.description }}
+                </div>
+            </div>
+
+            <div class="detail-section">
+                <div class="section-title">
+                    <span>📍 详细地址</span>
+                </div>
+                <div class="description-text">
+                    {{ attraction.address }}
+                </div>
+            </div>
+
+            <div class="detail-section">
+                <div class="section-title">
+                    <span>🏷️ 景点标签</span>
+                </div>
+                <div class="tags-container">
+                    {% for tag in attraction.tags.split(',') %}
+                    <span class="tag">{{ tag.strip() }}</span>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <a href="/recommend" class="btn btn-primary btn-large">
+                    🎯 获取个性化推荐
+                </a>
+                <a href="/attractions" class="btn btn-outline-green btn-large">
+                    🗺️ 浏览其他景点
+                </a>
+            </div>
+        </div>
+
+        <footer>
+            <p>🌿 智慧旅游推荐系统 | 数据来源：携程、马蜂窝 | © 2026</p>
+        </footer>
+    </div>
+</body>
+</html>

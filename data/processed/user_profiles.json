@@ -1,0 +1,2502 @@
+[
+  {
+    "user_id": "U0001",
+    "demographic": {
+      "age": 21,
+      "gender": "Male",
+      "occupation_code": 4,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.5,
+      "rating_std": 0.77,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.3339130434782609,
+      0.2765217391304348,
+      0.0,
+      0.0382608695652174,
+      0.05739130434782609,
+      0.036521739130434785,
+      0.25739130434782614
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0002",
+    "demographic": {
+      "age": 32,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.78,
+      "rating_std": 0.79,
+      "total_ratings": 18
+    },
+    "preference_vector": [
+      0.33399999999999996,
+      0.258,
+      0.038,
+      0.036,
+      0.048,
+      0.05,
+      0.23600000000000002
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0003",
+    "demographic": {
+      "age": 43,
+      "gender": "Female",
+      "occupation_code": 2,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.68,
+      "rating_std": 0.75,
+      "total_ratings": 25
+    },
+    "preference_vector": [
+      0.42985074626865666,
+      0.25373134328358204,
+      0.02686567164179104,
+      0.02537313432835821,
+      0.05671641791044776,
+      0.03134328358208956,
+      0.17611940298507464
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0004",
+    "demographic": {
+      "age": 27,
+      "gender": "Female",
+      "occupation_code": 3,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.53,
+      "rating_std": 0.98,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.22039473684210528,
+      0.4457236842105264,
+      0.03453947368421053,
+      0.039473684210526314,
+      0.13157894736842105,
+      0.027960526315789477,
+      0.10032894736842105
+    ],
+    "cluster_id": 0,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0005",
+    "demographic": {
+      "age": 29,
+      "gender": "Male",
+      "occupation_code": 3,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.02,
+      "rating_std": 0.86,
+      "total_ratings": 28
+    },
+    "preference_vector": [
+      0.5124260355029585,
+      0.2461538461538461,
+      0.020118343195266272,
+      0.0,
+      0.0437869822485207,
+      0.02603550295857988,
+      0.15147928994082838
+    ],
+    "cluster_id": 1,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0006",
+    "demographic": {
+      "age": 33,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.83,
+      "rating_std": 0.98,
+      "total_ratings": 26
+    },
+    "preference_vector": [
+      0.4320652173913043,
+      0.1875,
+      0.00951086956521739,
+      0.0,
+      0.05163043478260869,
+      0.027173913043478257,
+      0.2921195652173913
+    ],
+    "cluster_id": 3,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0007",
+    "demographic": {
+      "age": 60,
+      "gender": "Male",
+      "occupation_code": 4,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.02,
+      "rating_std": 1.04,
+      "total_ratings": 16
+    },
+    "preference_vector": [
+      0.41407867494824013,
+      0.18219461697722564,
+      0.014492753623188404,
+      0.0,
+      0.0,
+      0.03312629399585921,
+      0.3561076604554865
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0008",
+    "demographic": {
+      "age": 39,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.53,
+      "rating_std": 0.71,
+      "total_ratings": 19
+    },
+    "preference_vector": [
+      0.29937629937629934,
+      0.17879417879417883,
+      0.08316008316008315,
+      0.0,
+      0.10187110187110188,
+      0.08316008316008315,
+      0.2536382536382536
+    ],
+    "cluster_id": 4,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0009",
+    "demographic": {
+      "age": 30,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.2,
+      "rating_std": 0.89,
+      "total_ratings": 29
+    },
+    "preference_vector": [
+      0.3448275862068965,
+      0.3385579937304075,
+      0.03134796238244514,
+      0.037617554858934164,
+      0.12539184952978055,
+      0.025078369905956112,
+      0.09717868338557993
+    ],
+    "cluster_id": 4,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0010",
+    "demographic": {
+      "age": 39,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.54,
+      "rating_std": 0.67,
+      "total_ratings": 16
+    },
+    "preference_vector": [
+      0.26289926289926296,
+      0.17690417690417695,
+      0.0,
+      0.04176904176904179,
+      0.10073710073710075,
+      0.0,
+      0.4176904176904178
+    ],
+    "cluster_id": 3,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0011",
+    "demographic": {
+      "age": 41,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.95,
+      "rating_std": 0.91,
+      "total_ratings": 28
+    },
+    "preference_vector": [
+      0.4806295399515738,
+      0.1961259079903148,
+      0.0,
+      0.02300242130750605,
+      0.04842615012106537,
+      0.02542372881355932,
+      0.2263922518159806
+    ],
+    "cluster_id": 3,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0012",
+    "demographic": {
+      "age": 21,
+      "gender": "Male",
+      "occupation_code": 2,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.73,
+      "rating_std": 0.88,
+      "total_ratings": 20
+    },
+    "preference_vector": [
+      0.31318681318681324,
+      0.29120879120879123,
+      0.07142857142857144,
+      0.0,
+      0.12820512820512822,
+      0.0,
+      0.19597069597069597
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0013",
+    "demographic": {
+      "age": 18,
+      "gender": "Male",
+      "occupation_code": 7,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.75,
+      "rating_std": 0.84,
+      "total_ratings": 18
+    },
+    "preference_vector": [
+      0.2767676767676768,
+      0.40404040404040403,
+      0.0,
+      0.04242424242424243,
+      0.05656565656565656,
+      0.048484848484848485,
+      0.1717171717171717
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0014",
+    "demographic": {
+      "age": 35,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.29,
+      "rating_std": 0.81,
+      "total_ratings": 28
+    },
+    "preference_vector": [
+      0.325,
+      0.34062499999999996,
+      0.026562500000000003,
+      0.028124999999999997,
+      0.11875,
+      0.0375,
+      0.12343749999999999
+    ],
+    "cluster_id": 4,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0015",
+    "demographic": {
+      "age": 45,
+      "gender": "Female",
+      "occupation_code": 3,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 4.0,
+      "rating_std": 0.88,
+      "total_ratings": 28
+    },
+    "preference_vector": [
+      0.506555423122765,
+      0.1847437425506555,
+      0.014302741358760428,
+      0.022646007151370672,
+      0.05125148986889153,
+      0.025029797377830745,
+      0.1954707985697258
+    ],
+    "cluster_id": 3,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0016",
+    "demographic": {
+      "age": 33,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.95,
+      "rating_std": 0.77,
+      "total_ratings": 20
+    },
+    "preference_vector": [
+      0.416243654822335,
+      0.14551607445008463,
+      0.02876480541455161,
+      0.0,
+      0.07614213197969542,
+      0.0,
+      0.3333333333333333
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0017",
+    "demographic": {
+      "age": 29,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.89,
+      "rating_std": 0.67,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.4329268292682926,
+      0.18495934959349591,
+      0.04268292682926829,
+      0.0508130081300813,
+      0.048780487804878044,
+      0.0,
+      0.23983739837398374
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0018",
+    "demographic": {
+      "age": 33,
+      "gender": "Female",
+      "occupation_code": 7,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.81,
+      "rating_std": 0.75,
+      "total_ratings": 15
+    },
+    "preference_vector": [
+      0.36817102137767227,
+      0.3016627078384798,
+      0.0,
+      0.0,
+      0.0,
+      0.05463182897862233,
+      0.27553444180522574
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0019",
+    "demographic": {
+      "age": 25,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 4.06,
+      "rating_std": 0.68,
+      "total_ratings": 16
+    },
+    "preference_vector": [
+      0.4836734693877551,
+      0.1489795918367347,
+      0.04081632653061224,
+      0.0,
+      0.0,
+      0.0,
+      0.32653061224489793
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0020",
+    "demographic": {
+      "age": 35,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.15,
+      "rating_std": 0.78,
+      "total_ratings": 19
+    },
+    "preference_vector": [
+      0.4117647058823528,
+      0.2794117647058823,
+      0.04411764705882352,
+      0.041666666666666664,
+      0.0980392156862745,
+      0.053921568627450976,
+      0.071078431372549
+    ],
+    "cluster_id": 4,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0021",
+    "demographic": {
+      "age": 29,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.34,
+      "rating_std": 1.03,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.2958748221906116,
+      0.42816500711237543,
+      0.03556187766714082,
+      0.022759601706970126,
+      0.11379800853485063,
+      0.0,
+      0.1038406827880512
+    ],
+    "cluster_id": 4,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0022",
+    "demographic": {
+      "age": 24,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.92,
+      "rating_std": 0.61,
+      "total_ratings": 29
+    },
+    "preference_vector": [
+      0.4245283018867925,
+      0.23702830188679253,
+      0.030660377358490573,
+      0.0,
+      0.04952830188679246,
+      0.025943396226415102,
+      0.23231132075471705
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0023",
+    "demographic": {
+      "age": 53,
+      "gender": "Female",
+      "occupation_code": 3,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 4.01,
+      "rating_std": 1.02,
+      "total_ratings": 27
+    },
+    "preference_vector": [
+      0.3972939729397294,
+      0.17589175891758918,
+      0.03075030750307503,
+      0.03075030750307503,
+      0.022140221402214028,
+      0.0,
+      0.34317343173431736
+    ],
+    "cluster_id": 1,
+    "reported_preference": "康养休闲"
+  },
+  {
+    "user_id": "U0024",
+    "demographic": {
+      "age": 32,
+      "gender": "Male",
+      "occupation_code": 2,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.87,
+      "rating_std": 0.8,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.33665008291873966,
+      0.2902155887230514,
+      0.03150912106135987,
+      0.0,
+      0.03814262023217247,
+      0.03814262023217247,
+      0.26533996683250416
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0025",
+    "demographic": {
+      "age": 25,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.83,
+      "rating_std": 0.78,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.24386503067484666,
+      0.2837423312883436,
+      0.03680981595092025,
+      0.026073619631901846,
+      0.06441717791411045,
+      0.0383435582822086,
+      0.3067484662576688
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0026",
+    "demographic": {
+      "age": 34,
+      "gender": "Female",
+      "occupation_code": 3,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.44,
+      "rating_std": 0.75,
+      "total_ratings": 15
+    },
+    "preference_vector": [
+      0.29234972677595633,
+      0.4754098360655739,
+      0.06010928961748635,
+      0.0,
+      0.10928961748633881,
+      0.0,
+      0.06284153005464482
+    ],
+    "cluster_id": 4,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0027",
+    "demographic": {
+      "age": 25,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.93,
+      "rating_std": 0.7,
+      "total_ratings": 26
+    },
+    "preference_vector": [
+      0.32982917214191854,
+      0.22076215505913266,
+      0.026281208935611033,
+      0.02102496714848883,
+      0.06438896189224703,
+      0.03285151116951379,
+      0.30486202365308807
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0028",
+    "demographic": {
+      "age": 55,
+      "gender": "Female",
+      "occupation_code": 3,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.21,
+      "rating_std": 0.76,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.5091575091575092,
+      0.15750915750915756,
+      0.04212454212454213,
+      0.0,
+      0.0,
+      0.0,
+      0.29120879120879123
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0029",
+    "demographic": {
+      "age": 29,
+      "gender": "Male",
+      "occupation_code": 3,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 4.03,
+      "rating_std": 0.69,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.34203296703296704,
+      0.25961538461538464,
+      0.0,
+      0.0,
+      0.03296703296703297,
+      0.03571428571428572,
+      0.32967032967032966
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0030",
+    "demographic": {
+      "age": 20,
+      "gender": "Female",
+      "occupation_code": 7,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.85,
+      "rating_std": 0.66,
+      "total_ratings": 29
+    },
+    "preference_vector": [
+      0.41646489104116224,
+      0.2675544794188862,
+      0.03268765133171913,
+      0.02784503631961259,
+      0.046004842615012115,
+      0.01937046004842615,
+      0.1900726392251816
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0031",
+    "demographic": {
+      "age": 44,
+      "gender": "Male",
+      "occupation_code": 5,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.06,
+      "rating_std": 0.92,
+      "total_ratings": 15
+    },
+    "preference_vector": [
+      0.5119825708061002,
+      0.1328976034858388,
+      0.030501089324618737,
+      0.0,
+      0.0,
+      0.04793028322440088,
+      0.2766884531590414
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0032",
+    "demographic": {
+      "age": 40,
+      "gender": "Male",
+      "occupation_code": 0,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.44,
+      "rating_std": 0.67,
+      "total_ratings": 28
+    },
+    "preference_vector": [
+      0.3005865102639296,
+      0.24926686217008798,
+      0.05865102639296187,
+      0.03665689149560117,
+      0.06304985337243403,
+      0.05865102639296187,
+      0.23313782991202342
+    ],
+    "cluster_id": 4,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0033",
+    "demographic": {
+      "age": 35,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.85,
+      "rating_std": 0.96,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.483969465648855,
+      0.22290076335877865,
+      0.015267175572519083,
+      0.0366412213740458,
+      0.025954198473282446,
+      0.03206106870229008,
+      0.183206106870229
+    ],
+    "cluster_id": 3,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0034",
+    "demographic": {
+      "age": 21,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 4.25,
+      "rating_std": 0.69,
+      "total_ratings": 15
+    },
+    "preference_vector": [
+      0.40163934426229514,
+      0.1598360655737705,
+      0.0,
+      0.034836065573770496,
+      0.0,
+      0.0,
+      0.40368852459016397
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0035",
+    "demographic": {
+      "age": 44,
+      "gender": "Female",
+      "occupation_code": 7,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.98,
+      "rating_std": 0.79,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.41119999999999995,
+      0.17759999999999995,
+      0.0,
+      0.027200000000000002,
+      0.0352,
+      0.0304,
+      0.31839999999999996
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0036",
+    "demographic": {
+      "age": 53,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.85,
+      "rating_std": 1.06,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.22268041237113403,
+      0.22886597938144332,
+      0.049484536082474224,
+      0.03917525773195876,
+      0.04742268041237114,
+      0.0,
+      0.41237113402061853
+    ],
+    "cluster_id": 2,
+    "reported_preference": "康养休闲"
+  },
+  {
+    "user_id": "U0037",
+    "demographic": {
+      "age": 24,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.7,
+      "rating_std": 0.85,
+      "total_ratings": 25
+    },
+    "preference_vector": [
+      0.27958579881656803,
+      0.4142011834319527,
+      0.0,
+      0.0,
+      0.038461538461538464,
+      0.028106508875739646,
+      0.23964497041420119
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0038",
+    "demographic": {
+      "age": 64,
+      "gender": "Male",
+      "occupation_code": 0,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 4.21,
+      "rating_std": 1.04,
+      "total_ratings": 16
+    },
+    "preference_vector": [
+      0.6237816764132554,
+      0.11695906432748539,
+      0.02339181286549708,
+      0.04288499025341131,
+      0.04678362573099415,
+      0.0,
+      0.14619883040935674
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0039",
+    "demographic": {
+      "age": 49,
+      "gender": "Female",
+      "occupation_code": 7,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.72,
+      "rating_std": 0.87,
+      "total_ratings": 19
+    },
+    "preference_vector": [
+      0.3934108527131782,
+      0.2248062015503876,
+      0.03294573643410853,
+      0.04457364341085271,
+      0.03488372093023255,
+      0.04263565891472868,
+      0.22674418604651161
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0040",
+    "demographic": {
+      "age": 31,
+      "gender": "Male",
+      "occupation_code": 5,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.33,
+      "rating_std": 0.94,
+      "total_ratings": 28
+    },
+    "preference_vector": [
+      0.289877300613497,
+      0.39877300613496935,
+      0.03374233128834356,
+      0.0352760736196319,
+      0.11963190184049079,
+      0.026073619631901843,
+      0.09662576687116564
+    ],
+    "cluster_id": 4,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0041",
+    "demographic": {
+      "age": 44,
+      "gender": "Male",
+      "occupation_code": 0,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.85,
+      "rating_std": 0.79,
+      "total_ratings": 22
+    },
+    "preference_vector": [
+      0.3524720893141946,
+      0.2392344497607656,
+      0.030303030303030304,
+      0.0,
+      0.06539074960127592,
+      0.0,
+      0.3125996810207337
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0042",
+    "demographic": {
+      "age": 27,
+      "gender": "Female",
+      "occupation_code": 7,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.38,
+      "rating_std": 1.08,
+      "total_ratings": 19
+    },
+    "preference_vector": [
+      0.28256070640176606,
+      0.41059602649006627,
+      0.052980132450331126,
+      0.04194260485651214,
+      0.08830022075055188,
+      0.0,
+      0.12362030905077263
+    ],
+    "cluster_id": 0,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0043",
+    "demographic": {
+      "age": 35,
+      "gender": "Female",
+      "occupation_code": 5,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 4.04,
+      "rating_std": 0.93,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.5430359937402192,
+      0.20031298904538344,
+      0.015649452269170583,
+      0.0,
+      0.029733959311424103,
+      0.0,
+      0.21126760563380284
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0044",
+    "demographic": {
+      "age": 19,
+      "gender": "Female",
+      "occupation_code": 5,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.57,
+      "rating_std": 0.85,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.36850649350649356,
+      0.32467532467532473,
+      0.0,
+      0.0,
+      0.10064935064935066,
+      0.029220779220779224,
+      0.17694805194805202
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0045",
+    "demographic": {
+      "age": 22,
+      "gender": "Female",
+      "occupation_code": 3,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.7,
+      "rating_std": 0.94,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.21786492374727667,
+      0.43572984749455335,
+      0.06753812636165575,
+      0.0457516339869281,
+      0.06318082788671023,
+      0.0,
+      0.1699346405228758
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0046",
+    "demographic": {
+      "age": 30,
+      "gender": "Male",
+      "occupation_code": 3,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.18,
+      "rating_std": 0.91,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.5952023988005996,
+      0.10494752623688154,
+      0.0,
+      0.0,
+      0.06896551724137928,
+      0.0,
+      0.23088455772113942
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0047",
+    "demographic": {
+      "age": 30,
+      "gender": "Male",
+      "occupation_code": 5,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.84,
+      "rating_std": 0.87,
+      "total_ratings": 28
+    },
+    "preference_vector": [
+      0.36020151133501255,
+      0.16750629722921914,
+      0.02267002518891687,
+      0.02644836272040302,
+      0.055415617128463476,
+      0.021410579345088162,
+      0.3463476070528967
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0048",
+    "demographic": {
+      "age": 41,
+      "gender": "Male",
+      "occupation_code": 5,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.87,
+      "rating_std": 0.79,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.3872093023255814,
+      0.17325581395348835,
+      0.02441860465116279,
+      0.02093023255813953,
+      0.04302325581395349,
+      0.026744186046511628,
+      0.3244186046511628
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0049",
+    "demographic": {
+      "age": 23,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.76,
+      "rating_std": 0.83,
+      "total_ratings": 20
+    },
+    "preference_vector": [
+      0.4174228675136116,
+      0.36297640653357527,
+      0.0,
+      0.0,
+      0.06533575317604354,
+      0.0,
+      0.15426497277676948
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0050",
+    "demographic": {
+      "age": 36,
+      "gender": "Male",
+      "occupation_code": 7,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.87,
+      "rating_std": 0.8,
+      "total_ratings": 27
+    },
+    "preference_vector": [
+      0.39534883720930225,
+      0.15633074935400515,
+      0.0297157622739018,
+      0.027131782945736427,
+      0.051679586563307484,
+      0.0297157622739018,
+      0.3100775193798449
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0051",
+    "demographic": {
+      "age": 25,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.8,
+      "rating_std": 0.88,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.26438569206842927,
+      0.4354587869362364,
+      0.0,
+      0.03265940902021773,
+      0.0948678071539658,
+      0.027993779160186624,
+      0.1446345256609642
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0052",
+    "demographic": {
+      "age": 39,
+      "gender": "Male",
+      "occupation_code": 5,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.89,
+      "rating_std": 0.75,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.45709570957095713,
+      0.20957095709570958,
+      0.03300330033003301,
+      0.03630363036303631,
+      0.0,
+      0.0,
+      0.26402640264026406
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0053",
+    "demographic": {
+      "age": 23,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.77,
+      "rating_std": 0.89,
+      "total_ratings": 26
+    },
+    "preference_vector": [
+      0.2652777777777778,
+      0.44305555555555565,
+      0.04861111111111112,
+      0.03333333333333334,
+      0.0,
+      0.03472222222222223,
+      0.17500000000000004
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0054",
+    "demographic": {
+      "age": 23,
+      "gender": "Male",
+      "occupation_code": 5,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.91,
+      "rating_std": 0.68,
+      "total_ratings": 18
+    },
+    "preference_vector": [
+      0.47992351816443596,
+      0.26003824091778205,
+      0.0,
+      0.0,
+      0.03632887189292543,
+      0.0,
+      0.22370936902485655
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0055",
+    "demographic": {
+      "age": 46,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.85,
+      "rating_std": 0.67,
+      "total_ratings": 25
+    },
+    "preference_vector": [
+      0.4628330995792427,
+      0.182328190743338,
+      0.0,
+      0.03085553997194951,
+      0.06872370266479665,
+      0.03085553997194951,
+      0.22440392706872372
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0056",
+    "demographic": {
+      "age": 42,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.11,
+      "rating_std": 0.87,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.5909090909090909,
+      0.16098484848484848,
+      0.030303030303030307,
+      0.04734848484848485,
+      0.0,
+      0.0,
+      0.17045454545454547
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0057",
+    "demographic": {
+      "age": 23,
+      "gender": "Female",
+      "occupation_code": 2,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.91,
+      "rating_std": 0.97,
+      "total_ratings": 18
+    },
+    "preference_vector": [
+      0.18546845124282982,
+      0.5334608030592735,
+      0.06309751434034416,
+      0.04397705544933078,
+      0.05353728489483747,
+      0.0,
+      0.12045889101338432
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0058",
+    "demographic": {
+      "age": 29,
+      "gender": "Male",
+      "occupation_code": 0,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.45,
+      "rating_std": 1.0,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.30319148936170215,
+      0.36524822695035464,
+      0.051418439716312055,
+      0.028368794326241138,
+      0.1400709219858156,
+      0.04609929078014185,
+      0.06560283687943264
+    ],
+    "cluster_id": 4,
+    "reported_preference": "现代建筑"
+  },
+  {
+    "user_id": "U0059",
+    "demographic": {
+      "age": 19,
+      "gender": "Female",
+      "occupation_code": 1,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 4.02,
+      "rating_std": 0.67,
+      "total_ratings": 18
+    },
+    "preference_vector": [
+      0.5543278084714549,
+      0.12338858195211787,
+      0.0,
+      0.0,
+      0.03314917127071824,
+      0.0,
+      0.28913443830570906
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0060",
+    "demographic": {
+      "age": 56,
+      "gender": "Male",
+      "occupation_code": 2,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.8,
+      "rating_std": 0.89,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.4130434782608695,
+      0.22360248447204964,
+      0.035714285714285705,
+      0.027950310559006205,
+      0.017080745341614908,
+      0.034161490683229816,
+      0.24844720496894407
+    ],
+    "cluster_id": 2,
+    "reported_preference": "康养休闲"
+  },
+  {
+    "user_id": "U0061",
+    "demographic": {
+      "age": 41,
+      "gender": "Female",
+      "occupation_code": 2,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.38,
+      "rating_std": 0.59,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.3207282913165268,
+      0.27030812324929976,
+      0.0,
+      0.029411764705882356,
+      0.06022408963585436,
+      0.05602240896358544,
+      0.2633053221288516
+    ],
+    "cluster_id": 3,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0062",
+    "demographic": {
+      "age": 59,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 4.31,
+      "rating_std": 0.82,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.5179856115107914,
+      0.15539568345323743,
+      0.0,
+      0.0,
+      0.034532374100719423,
+      0.034532374100719423,
+      0.2575539568345324
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0063",
+    "demographic": {
+      "age": 25,
+      "gender": "Male",
+      "occupation_code": 7,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.11,
+      "rating_std": 1.0,
+      "total_ratings": 29
+    },
+    "preference_vector": [
+      0.21895424836601307,
+      0.3905228758169934,
+      0.06535947712418301,
+      0.026143790849673203,
+      0.05392156862745098,
+      0.049019607843137254,
+      0.19607843137254902
+    ],
+    "cluster_id": 4,
+    "reported_preference": "娱乐休闲"
+  },
+  {
+    "user_id": "U0064",
+    "demographic": {
+      "age": 35,
+      "gender": "Female",
+      "occupation_code": 2,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.88,
+      "rating_std": 0.73,
+      "total_ratings": 20
+    },
+    "preference_vector": [
+      0.42361111111111105,
+      0.14409722222222224,
+      0.03819444444444445,
+      0.0,
+      0.08333333333333333,
+      0.036458333333333336,
+      0.2743055555555556
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0065",
+    "demographic": {
+      "age": 22,
+      "gender": "Male",
+      "occupation_code": 4,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.81,
+      "rating_std": 0.75,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.40165876777251164,
+      0.207345971563981,
+      0.024881516587677722,
+      0.02606635071090047,
+      0.0414691943127962,
+      0.02369668246445497,
+      0.2748815165876777
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0066",
+    "demographic": {
+      "age": 28,
+      "gender": "Male",
+      "occupation_code": 1,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.8,
+      "rating_std": 0.69,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.4309063893016344,
+      0.21991084695393756,
+      0.031203566121842493,
+      0.0,
+      0.05497771173848439,
+      0.025260029717682018,
+      0.23774145616641898
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0067",
+    "demographic": {
+      "age": 37,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.53,
+      "rating_std": 0.72,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.2570016474464579,
+      0.23064250411861617,
+      0.0658978583196046,
+      0.0,
+      0.06260296540362438,
+      0.0658978583196046,
+      0.31795716639209226
+    ],
+    "cluster_id": 4,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0068",
+    "demographic": {
+      "age": 42,
+      "gender": "Male",
+      "occupation_code": 2,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.88,
+      "rating_std": 0.89,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.4069529652351738,
+      0.14314928425357873,
+      0.0245398773006135,
+      0.04294478527607362,
+      0.08384458077709611,
+      0.049079754601226995,
+      0.2494887525562372
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0069",
+    "demographic": {
+      "age": 34,
+      "gender": "Female",
+      "occupation_code": 2,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.81,
+      "rating_std": 1.02,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.4150943396226415,
+      0.21593291404612158,
+      0.012578616352201259,
+      0.03563941299790357,
+      0.0,
+      0.0,
+      0.32075471698113206
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0070",
+    "demographic": {
+      "age": 19,
+      "gender": "Male",
+      "occupation_code": 2,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.73,
+      "rating_std": 0.88,
+      "total_ratings": 26
+    },
+    "preference_vector": [
+      0.2581100141043723,
+      0.394922425952045,
+      0.04936530324400563,
+      0.02397743300423131,
+      0.08321579689703805,
+      0.0,
+      0.19040902679830743
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0071",
+    "demographic": {
+      "age": 36,
+      "gender": "Female",
+      "occupation_code": 2,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 4.04,
+      "rating_std": 0.95,
+      "total_ratings": 25
+    },
+    "preference_vector": [
+      0.513797634691196,
+      0.1813403416557162,
+      0.018396846254927726,
+      0.0,
+      0.02628120893561104,
+      0.028909329829172145,
+      0.23127463863337716
+    ],
+    "cluster_id": 3,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0072",
+    "demographic": {
+      "age": 44,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.95,
+      "rating_std": 0.81,
+      "total_ratings": 17
+    },
+    "preference_vector": [
+      0.3286852589641435,
+      0.27689243027888455,
+      0.041832669322709175,
+      0.0,
+      0.0,
+      0.033864541832669334,
+      0.3187250996015937
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0073",
+    "demographic": {
+      "age": 24,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.95,
+      "rating_std": 0.66,
+      "total_ratings": 26
+    },
+    "preference_vector": [
+      0.33463541666666663,
+      0.296875,
+      0.029947916666666664,
+      0.03125,
+      0.052083333333333336,
+      0.0,
+      0.25520833333333337
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0074",
+    "demographic": {
+      "age": 24,
+      "gender": "Female",
+      "occupation_code": 1,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 4.04,
+      "rating_std": 0.62,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.3515881708652794,
+      0.24424972617743704,
+      0.0,
+      0.02847754654983571,
+      0.05038335158817087,
+      0.02847754654983571,
+      0.29682365826944146
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0075",
+    "demographic": {
+      "age": 38,
+      "gender": "Male",
+      "occupation_code": 4,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.03,
+      "rating_std": 0.92,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.49713467048710597,
+      0.15329512893982808,
+      0.010028653295128937,
+      0.0,
+      0.03151862464183381,
+      0.030085959885386815,
+      0.2779369627507163
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0076",
+    "demographic": {
+      "age": 35,
+      "gender": "Male",
+      "occupation_code": 1,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 4.21,
+      "rating_std": 0.87,
+      "total_ratings": 18
+    },
+    "preference_vector": [
+      0.5493934142114385,
+      0.1369150779896014,
+      0.0,
+      0.0,
+      0.03639514731369151,
+      0.0415944540727903,
+      0.23570190641247835
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0077",
+    "demographic": {
+      "age": 57,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 4.0,
+      "rating_std": 0.82,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.45151953690303903,
+      0.2648335745296671,
+      0.0,
+      0.03762662807525325,
+      0.015918958031837915,
+      0.0,
+      0.23010130246020258
+    ],
+    "cluster_id": 2,
+    "reported_preference": "康养休闲"
+  },
+  {
+    "user_id": "U0078",
+    "demographic": {
+      "age": 44,
+      "gender": "Male",
+      "occupation_code": 4,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 4.03,
+      "rating_std": 0.95,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.5220264317180617,
+      0.1949339207048459,
+      0.009911894273127754,
+      0.020925110132158593,
+      0.046255506607929514,
+      0.019823788546255508,
+      0.18612334801762118
+    ],
+    "cluster_id": 1,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0079",
+    "demographic": {
+      "age": 25,
+      "gender": "Male",
+      "occupation_code": 7,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.76,
+      "rating_std": 0.88,
+      "total_ratings": 16
+    },
+    "preference_vector": [
+      0.3484162895927601,
+      0.36199095022624433,
+      0.08144796380090497,
+      0.04072398190045248,
+      0.06561085972850678,
+      0.04524886877828054,
+      0.05656108597285067
+    ],
+    "cluster_id": 0,
+    "reported_preference": "城市体验"
+  },
+  {
+    "user_id": "U0080",
+    "demographic": {
+      "age": 48,
+      "gender": "Male",
+      "occupation_code": 2,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.91,
+      "rating_std": 0.75,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.3539518900343644,
+      0.20045819014891186,
+      0.029782359679266908,
+      0.026345933562428415,
+      0.04581901489117986,
+      0.025200458190148923,
+      0.31844215349370003
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0081",
+    "demographic": {
+      "age": 43,
+      "gender": "Male",
+      "occupation_code": 4,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.49,
+      "rating_std": 0.68,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.3881118881118882,
+      0.14510489510489513,
+      0.06643356643356643,
+      0.03671328671328672,
+      0.06468531468531469,
+      0.06993006993006994,
+      0.22902097902097904
+    ],
+    "cluster_id": 4,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0082",
+    "demographic": {
+      "age": 19,
+      "gender": "Female",
+      "occupation_code": 3,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.87,
+      "rating_std": 0.73,
+      "total_ratings": 19
+    },
+    "preference_vector": [
+      0.4010989010989011,
+      0.23809523809523808,
+      0.03663003663003663,
+      0.03296703296703296,
+      0.038461538461538464,
+      0.03296703296703296,
+      0.21978021978021978
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0083",
+    "demographic": {
+      "age": 56,
+      "gender": "Female",
+      "occupation_code": 7,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 4.06,
+      "rating_std": 0.77,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.4338549075391181,
+      0.18776671408250356,
+      0.0,
+      0.0,
+      0.05832147937411095,
+      0.03698435277382646,
+      0.283072546230441
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0084",
+    "demographic": {
+      "age": 42,
+      "gender": "Male",
+      "occupation_code": 7,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.5,
+      "rating_std": 0.65,
+      "total_ratings": 16
+    },
+    "preference_vector": [
+      0.3375,
+      0.2125,
+      0.1,
+      0.0,
+      0.1025,
+      0.0,
+      0.2475
+    ],
+    "cluster_id": 4,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0085",
+    "demographic": {
+      "age": 27,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 4.03,
+      "rating_std": 0.68,
+      "total_ratings": 23
+    },
+    "preference_vector": [
+      0.4002869440459111,
+      0.22381635581061693,
+      0.0,
+      0.035868005738880916,
+      0.05308464849354376,
+      0.0,
+      0.28694404591104733
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0086",
+    "demographic": {
+      "age": 33,
+      "gender": "Male",
+      "occupation_code": 5,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.8,
+      "rating_std": 0.8,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.42248722316865417,
+      0.2010221465076661,
+      0.0,
+      0.03747870528109029,
+      0.07325383304940374,
+      0.0,
+      0.2657580919931857
+    ],
+    "cluster_id": 2,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0087",
+    "demographic": {
+      "age": 18,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.22,
+      "rating_std": 1.02,
+      "total_ratings": 30
+    },
+    "preference_vector": [
+      0.19849624060150373,
+      0.4180451127819548,
+      0.060150375939849614,
+      0.027067669172932324,
+      0.06315789473684208,
+      0.046616541353383445,
+      0.1864661654135338
+    ],
+    "cluster_id": 4,
+    "reported_preference": "娱乐休闲"
+  },
+  {
+    "user_id": "U0088",
+    "demographic": {
+      "age": 43,
+      "gender": "Female",
+      "occupation_code": 1,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.95,
+      "rating_std": 0.91,
+      "total_ratings": 26
+    },
+    "preference_vector": [
+      0.4609375,
+      0.1953125,
+      0.020833333333333336,
+      0.0234375,
+      0.053385416666666664,
+      0.027343750000000003,
+      0.21874999999999997
+    ],
+    "cluster_id": 1,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0089",
+    "demographic": {
+      "age": 39,
+      "gender": "Female",
+      "occupation_code": 7,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.86,
+      "rating_std": 0.85,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.3192419825072887,
+      0.24489795918367355,
+      0.029154518950437327,
+      0.0,
+      0.02332361516034986,
+      0.03352769679300292,
+      0.3498542274052479
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0090",
+    "demographic": {
+      "age": 38,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.81,
+      "rating_std": 0.85,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.2818991097922849,
+      0.21216617210682495,
+      0.031157270029673594,
+      0.02818991097922849,
+      0.060830860534124634,
+      0.03412462908011869,
+      0.3516320474777449
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0091",
+    "demographic": {
+      "age": 30,
+      "gender": "Female",
+      "occupation_code": 5,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.93,
+      "rating_std": 0.91,
+      "total_ratings": 29
+    },
+    "preference_vector": [
+      0.42000000000000015,
+      0.19176470588235306,
+      0.012941176470588242,
+      0.027058823529411778,
+      0.05764705882352945,
+      0.02470588235294119,
+      0.26588235294117657
+    ],
+    "cluster_id": 1,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0092",
+    "demographic": {
+      "age": 39,
+      "gender": "Female",
+      "occupation_code": 4,
+      "budget": 3000
+    },
+    "behavior": {
+      "avg_rating": 3.94,
+      "rating_std": 0.93,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.5056726094003242,
+      0.2820097244732577,
+      0.01458670988654781,
+      0.0,
+      0.0,
+      0.0,
+      0.19773095623987033
+    ],
+    "cluster_id": 2,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0093",
+    "demographic": {
+      "age": 28,
+      "gender": "Male",
+      "occupation_code": 6,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 4.05,
+      "rating_std": 0.9,
+      "total_ratings": 19
+    },
+    "preference_vector": [
+      0.5457685664939551,
+      0.12262521588946458,
+      0.02072538860103627,
+      0.0,
+      0.08117443868739203,
+      0.02936096718480138,
+      0.2003454231433506
+    ],
+    "cluster_id": 3,
+    "reported_preference": "历史文化"
+  },
+  {
+    "user_id": "U0094",
+    "demographic": {
+      "age": 21,
+      "gender": "Male",
+      "occupation_code": 7,
+      "budget": 5000
+    },
+    "behavior": {
+      "avg_rating": 3.99,
+      "rating_std": 0.67,
+      "total_ratings": 22
+    },
+    "preference_vector": [
+      0.38508371385083706,
+      0.25722983257229826,
+      0.036529680365296795,
+      0.0,
+      0.025875190258751898,
+      0.0,
+      0.29528158295281576
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0095",
+    "demographic": {
+      "age": 21,
+      "gender": "Female",
+      "occupation_code": 1,
+      "budget": 8000
+    },
+    "behavior": {
+      "avg_rating": 3.27,
+      "rating_std": 1.08,
+      "total_ratings": 18
+    },
+    "preference_vector": [
+      0.15686274509803927,
+      0.5514705882352943,
+      0.09803921568627454,
+      0.0,
+      0.08333333333333336,
+      0.0,
+      0.11029411764705885
+    ],
+    "cluster_id": 4,
+    "reported_preference": "娱乐休闲"
+  },
+  {
+    "user_id": "U0096",
+    "demographic": {
+      "age": 57,
+      "gender": "Female",
+      "occupation_code": 6,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.92,
+      "rating_std": 0.94,
+      "total_ratings": 24
+    },
+    "preference_vector": [
+      0.4171428571428571,
+      0.1685714285714286,
+      0.02428571428571429,
+      0.03428571428571429,
+      0.012857142857142855,
+      0.0,
+      0.34285714285714286
+    ],
+    "cluster_id": 3,
+    "reported_preference": "康养休闲"
+  },
+  {
+    "user_id": "U0097",
+    "demographic": {
+      "age": 33,
+      "gender": "Female",
+      "occupation_code": 5,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.86,
+      "rating_std": 0.76,
+      "total_ratings": 22
+    },
+    "preference_vector": [
+      0.38791732909379967,
+      0.19554848966613675,
+      0.03497615262321145,
+      0.0,
+      0.03815580286168521,
+      0.03497615262321145,
+      0.30842607313195547
+    ],
+    "cluster_id": 1,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0098",
+    "demographic": {
+      "age": 59,
+      "gender": "Female",
+      "occupation_code": 2,
+      "budget": 10000
+    },
+    "behavior": {
+      "avg_rating": 3.87,
+      "rating_std": 0.87,
+      "total_ratings": 29
+    },
+    "preference_vector": [
+      0.32009626955475323,
+      0.2226233453670276,
+      0.022864019253910947,
+      0.024067388688327314,
+      0.04693140794223826,
+      0.026474127557160047,
+      0.3369434416365824
+    ],
+    "cluster_id": 3,
+    "reported_preference": "自然风光"
+  },
+  {
+    "user_id": "U0099",
+    "demographic": {
+      "age": 37,
+      "gender": "Male",
+      "occupation_code": 4,
+      "budget": 1000
+    },
+    "behavior": {
+      "avg_rating": 3.45,
+      "rating_std": 0.56,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.20428015564202345,
+      0.2568093385214009,
+      0.07392996108949418,
+      0.046692607003891065,
+      0.07392996108949418,
+      0.0,
+      0.34435797665369666
+    ],
+    "cluster_id": 4,
+    "reported_preference": "亲子活动"
+  },
+  {
+    "user_id": "U0100",
+    "demographic": {
+      "age": 61,
+      "gender": "Female",
+      "occupation_code": 0,
+      "budget": 2000
+    },
+    "behavior": {
+      "avg_rating": 3.94,
+      "rating_std": 0.81,
+      "total_ratings": 21
+    },
+    "preference_vector": [
+      0.580906148867314,
+      0.17475728155339806,
+      0.0,
+      0.0,
+      0.014563106796116504,
+      0.03559870550161813,
+      0.1941747572815534
+    ],
+    "cluster_id": 2,
+    "reported_preference": "康养休闲"
+  }
+]

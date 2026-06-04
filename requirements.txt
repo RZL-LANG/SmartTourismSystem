@@ -1,0 +1,14 @@
+flask
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+requests
+beautifulsoup4
+sqlalchemy
+mysql-connector-python
+jieba
+wordcloud
+openpyxl

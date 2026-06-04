@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>算法评估 - 智慧旅游推荐系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* 评估页面专属样式 */
+        .best-card {
+            background: linear-gradient(135deg, #0d9488, #14b8a6);
+            border-radius: 20px;
+            padding: 32px;
+            text-align: center;
+            margin-bottom: 32px;
+            color: white;
+        }
+
+        .best-icon {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        .best-card h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+        }
+
+        .best-score {
+            font-size: 28px;
+            font-weight: 700;
+            margin: 12px 0;
+        }
+
+        .metrics-card {
+            background: white;
+            border-radius: 20px;
+            padding: 28px;
+            margin-bottom: 32px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .metrics-card h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .metrics-sub {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 20px;
+        }
+
+        .metrics-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .metrics-table th {
+            background: #f8fafc;
+            padding: 14px;
+            text-align: center;
+            font-weight: 600;
+            color: #555;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .metrics-table td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+            color: #555;
+        }
+
+        .best-row {
+            background: #f0fdf4;
+        }
+
+        .rank-1 {
+            background: #fef3c7;
+            font-weight: 700;
+            color: #d97706;
+        }
+
+        .performance-bar-container {
+            width: 120px;
+            height: 8px;
+            background: #e2e8f0;
+            border-radius: 10px;
+            overflow: hidden;
+            margin: 0 auto;
+        }
+
+        .performance-bar {
+            height: 100%;
+            background: linear-gradient(90deg, #0d9488, #14b8a6);
+            border-radius: 10px;
+        }
+
+        .insight-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .insight-card {
+            background: white;
+            border-radius: 20px;
+            padding: 24px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .insight-card h4 {
+            font-size: 16px;
+            margin-bottom: 16px;
+            color: #0d9488;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .insight-card ul {
+            list-style: none;
+        }
+
+        .insight-card li {
+            padding: 8px 0;
+            color: #555;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .insight-card li::before {
+            content: "✓";
+            color: #0d9488;
+            font-weight: 700;
+        }
+
+        .formula-card {
+            background: #f8fafc;
+            border-radius: 16px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .formula {
+            font-family: monospace;
+            font-size: 16px;
+            color: #0d9488;
+            margin-top: 12px;
+            padding: 10px;
+            background: white;
+            border-radius: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .insight-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .metrics-table {
+                font-size: 12px;
+            }
+
+            .performance-bar-container {
+                width: 80px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 导航栏 -->
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="brand-icon">🌿</span>
+                <span class="brand-text">智慧旅游推荐系统</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/">首页</a></li>
+                <li><a href="/recommend">智能推荐</a></li>
+                <li><a href="/evaluation" class="active">算法评估</a></li>
+                <li><a href="/attractions">景点大全</a></li>
+            </ul>
+        </nav>
+
+        <!-- 头部 -->
+        <div class="hero">
+            <h2>📊 算法性能评估</h2>
+            <p>多维度评估推荐算法，确保推荐质量</p>
+        </div>
+
+        <!-- 最佳模型卡片 -->
+        <div class="best-card">
+            <div class="best-icon">🏆</div>
+            <h3>最佳推荐模型</h3>
+            <div class="best-score">{{ best_model.method }}</div>
+            <p>RMSE: {{ "%.4f"|format(best_model.rmse) }} | MAE: {{ "%.4f"|format(best_model.mae) }}</p>
+        </div>
+
+        <!-- 性能对比表格 -->
+        <div class="metrics-card">
+            <h3>📈 算法性能对比</h3>
+            <p class="metrics-sub">RMSE和MAE越低，表示推荐越准确</p>
+
+            <table class="metrics-table">
+                <thead>
+                    <tr>
+                        <th>排名</th>
+                        <th>推荐算法</th>
+                        <th>RMSE</th>
+                        <th>MAE</th>
+                        <th>性能</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for result in results|sort(attribute='rmse') %}
+                    <tr {% if loop.first %}class="best-row"{% endif %}>
+                        <td class="{% if loop.first %}rank-1{% endif %}">
+                            {% if loop.first %}🥇{% elif loop.index == 2 %}🥈{% elif loop.index == 3 %}🥉{% else %}{{ loop.index }}{% endif %}
+                        </td>
+                        <td><strong>{{ result.method }}</strong></td>
+                        <td>{{ "%.4f"|format(result.rmse) }}</td>
+                        <td>{{ "%.4f"|format(result.mae) }}</td>
+                        <td>
+                            <div class="performance-bar-container">
+                                <div class="performance-bar" style="width: {{ (1 - result.rmse/2) * 100 }}%"></div>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+
+        <!-- 评估分析 - 双列布局 -->
+        <div class="insight-grid">
+            <div class="insight-card">
+                <h4>🎯 关键发现</h4>
+                <ul>
+                    <li><strong>最佳模型</strong>：{{ best_model.method }} 表现最优</li>
+                    <li><strong>协同过滤</strong>：基础效果好，RMSE低至0.86</li>
+                    <li><strong>内容推荐</strong>：受限于景点数量，表现较弱</li>
+                    <li><strong>混合推荐</strong>：结合两者优势，进一步提升准确率</li>
+                </ul>
+            </div>
+            <div class="insight-card">
+                <h4>💡 优化建议</h4>
+                <ul>
+                    <li>增加更多景点数据（目前33个）</li>
+                    <li>丰富用户画像特征</li>
+                    <li>尝试深度学习模型（NCF）</li>
+                    <li>引入实时反馈机制</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- 评估方法说明 -->
+        <div class="insight-grid">
+            <div class="insight-card">
+                <h4>📐 RMSE（均方根误差）</h4>
+                <p style="font-size: 14px; color: #666; line-height: 1.6;">预测评分与实际评分的标准差，对较大误差更敏感</p>
+                <div class="formula-card">
+                    <div class="formula">RMSE = √(Σ(预测值-实际值)² / n)</div>
+                </div>
+            </div>
+            <div class="insight-card">
+                <h4>📏 MAE（平均绝对误差）</h4>
+                <p style="font-size: 14px; color: #666; line-height: 1.6;">预测评分与实际评分的平均绝对差值</p>
+                <div class="formula-card">
+                    <div class="formula">MAE = Σ|预测值-实际值| / n</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <footer>
+            <p>🌿 评估基于 80% 训练集 / 20% 测试集划分</p>
+        </footer>
+    </div>
+</body>
+</html>

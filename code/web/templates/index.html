@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智慧旅游推荐系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        /* 首页专属样式 - 统一浅绿色系 */
+        .hero {
+            background: linear-gradient(135deg, #0d9488, #14b8a6);
+            border-radius: 24px;
+            padding: 48px 32px;
+            text-align: center;
+            margin-bottom: 40px;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .hero p {
+            font-size: 16px;
+            opacity: 0.95;
+            margin-bottom: 24px;
+        }
+
+        .quick-actions {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .quick-btn {
+            background: rgba(255,255,255,0.2);
+            border: 1px solid rgba(255,255,255,0.3);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .quick-btn:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+        }
+
+        /* 统计卡片 - 6列 */
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 20px;
+            margin-bottom: 48px;
+        }
+
+        .stat-card {
+            background: white;
+            border-radius: 20px;
+            padding: 24px 16px;
+            text-align: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 24px rgba(13,148,136,0.15);
+        }
+
+        .stat-icon {
+            font-size: 32px;
+            margin-bottom: 12px;
+        }
+
+        .stat-number {
+            font-size: 28px;
+            font-weight: 700;
+            color: #0d9488;
+            margin-bottom: 6px;
+        }
+
+        .stat-label {
+            font-size: 13px;
+            color: #666;
+        }
+
+        /* 功能卡片 - 3列 */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+            margin-bottom: 48px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 20px;
+            padding: 32px 24px;
+            text-align: center;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+            transition: all 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 28px rgba(13,148,136,0.12);
+        }
+
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 12px;
+        }
+
+        .feature-card p {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .feature-stats {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .feature-stat {
+            text-align: center;
+        }
+
+        .feature-stat .num {
+            font-size: 22px;
+            font-weight: 700;
+            color: #0d9488;
+        }
+
+        .feature-stat .text {
+            font-size: 11px;
+            color: #888;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 28px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.2s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #0d9488, #14b8a6);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(13,148,136,0.3);
+        }
+
+        /* 算法介绍 - 4列 */
+        .algorithms-section {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 48px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+        }
+
+        .section-title {
+            font-size: 22px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 32px;
+            color: #333;
+        }
+
+        .algorithms-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .algo-card {
+            text-align: center;
+            padding: 24px 16px;
+            background: #f8fafc;
+            border-radius: 16px;
+            transition: all 0.2s;
+        }
+
+        .algo-card:hover {
+            transform: translateY(-4px);
+            background: #f0fdf4;
+        }
+
+        .algo-icon {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .algo-card h4 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .algo-card p {
+            font-size: 12px;
+            color: #777;
+            line-height: 1.5;
+        }
+
+        /* 工作流程 - 4列 */
+        .workflow-section {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            margin-bottom: 48px;
+            box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+        }
+
+        .workflow-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 24px;
+            margin-top: 16px;
+        }
+
+        .workflow-step {
+            text-align: center;
+        }
+
+        .step-number {
+            width: 56px;
+            height: 56px;
+            background: linear-gradient(135deg, #0d9488, #14b8a6);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            margin: 0 auto 16px;
+        }
+
+        .workflow-step h4 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .workflow-step p {
+            font-size: 12px;
+            color: #777;
+            line-height: 1.5;
+        }
+
+        /* 页脚 */
+        footer {
+            text-align: center;
+            padding: 32px 20px;
+            color: #888;
+            font-size: 13px;
+        }
+
+        /* 响应式 */
+        @media (max-width: 1000px) {
+            .stats-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .algorithms-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .workflow-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .algorithms-grid {
+                grid-template-columns: 1fr;
+            }
+            .workflow-grid {
+                grid-template-columns: 1fr;
+            }
+            .hero h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 导航栏 -->
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="brand-icon">🌿</span>
+                <span class="brand-text">智慧旅游推荐系统</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="/" class="active">首页</a></li>
+                <li><a href="/recommend">智能推荐</a></li>
+                <li><a href="/evaluation">算法评估</a></li>
+                <li><a href="/attractions">景点大全</a></li>
+            </ul>
+        </nav>
+
+        <!-- 头部横幅 -->
+        <div class="hero">
+            <h1>🌿 智慧旅游推荐系统 2026</h1>
+            <p>基于人工智能的个性化旅游目的地推荐</p>
+            <p style="font-size: 14px; opacity: 0.85;">从"人找信息"到"信息找人" | 让旅行更简单</p>
+            <div class="quick-actions">
+                <a href="/recommend" class="quick-btn">🎯 开始推荐</a>
+                <a href="/attractions" class="quick-btn">🗺️ 浏览景点</a>
+                <a href="/evaluation" class="quick-btn">📊 算法评估</a>
+            </div>
+        </div>
+
+        <!-- 统计卡片 -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">🏛️</div>
+                <div class="stat-number">{{ total_attractions }}</div>
+                <div class="stat-label">精选景点</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-number">{{ total_users }}</div>
+                <div class="stat-label">注册用户</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">⭐</div>
+                <div class="stat-number">{{ "%.1f"|format(avg_rating) }}</div>
+                <div class="stat-label">平均评分</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📊</div>
+                <div class="stat-number">{{ total_ratings }}</div>
+                <div class="stat-label">用户评分</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🔧</div>
+                <div class="stat-number">6</div>
+                <div class="stat-label">推荐算法</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">📅</div>
+                <div class="stat-number">2026</div>
+                <div class="stat-label">最新版本</div>
+            </div>
+        </div>
+
+        <!-- 功能入口 -->
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>个性化推荐</h3>
+                <p>基于协同过滤和内容分析，为您推荐最合适的旅游目的地</p>
+                <div class="feature-stats">
+                    <div class="feature-stat">
+                        <div class="num">3种</div>
+                        <div class="text">核心算法</div>
+                    </div>
+                    <div class="feature-stat">
+                        <div class="num">6种</div>
+                        <div class="text">推荐策略</div>
+                    </div>
+                </div>
+                <a href="/recommend" class="btn btn-primary">开始推荐 →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">📈</div>
+                <h3>算法评估</h3>
+                <p>多维度评估推荐算法性能，确保推荐质量</p>
+                <div class="feature-stats">
+                    <div class="feature-stat">
+                        <div class="num">RMSE</div>
+                        <div class="text">0.9275</div>
+                    </div>
+                    <div class="feature-stat">
+                        <div class="num">MAE</div>
+                        <div class="text">0.7580</div>
+                    </div>
+                </div>
+                <a href="/evaluation" class="btn btn-primary">查看评估 →</a>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">🗺️</div>
+                <h3>景点大全</h3>
+                <p>浏览所有景点信息，了解详细的景点介绍</p>
+                <div class="feature-stats">
+                    <div class="feature-stat">
+                        <div class="num">{{ total_attractions }}</div>
+                        <div class="text">精选景点</div>
+                    </div>
+                    <div class="feature-stat">
+                        <div class="num">7类</div>
+                        <div class="text">景点类型</div>
+                    </div>
+                </div>
+                <a href="/attractions" class="btn btn-primary">浏览景点 →</a>
+            </div>
+        </div>
+
+        <!-- 算法介绍 -->
+        <div class="algorithms-section">
+            <h2 class="section-title">🤖 核心推荐算法</h2>
+            <div class="algorithms-grid">
+                <div class="algo-card">
+                    <div class="algo-icon">👥</div>
+                    <h4>协同过滤</h4>
+                    <p>寻找与您品味相似的用户，推荐他们喜欢的景点</p>
+                </div>
+                <div class="algo-card">
+                    <div class="algo-icon">📝</div>
+                    <h4>基于内容</h4>
+                    <p>分析景点特征，推荐相似景点</p>
+                </div>
+                <div class="algo-card">
+                    <div class="algo-icon">🔀</div>
+                    <h4>混合推荐</h4>
+                    <p>结合协同过滤和内容分析，提供更精准推荐</p>
+                </div>
+                <div class="algo-card">
+                    <div class="algo-icon">🔥</div>
+                    <h4>热门推荐</h4>
+                    <p>基于景点热度和评分，推荐最受欢迎景点</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 工作流程 -->
+        <div class="workflow-section">
+            <h2 class="section-title">⚙️ 系统工作流程</h2>
+            <div class="workflow-grid">
+                <div class="workflow-step">
+                    <div class="step-number">1</div>
+                    <h4>数据采集</h4>
+                    <p>从携程、马蜂窝等平台采集真实旅游数据</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">2</div>
+                    <h4>数据预处理</h4>
+                    <p>数据清洗、特征工程、文本向量化</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">3</div>
+                    <h4>用户画像</h4>
+                    <p>构建用户行为特征、偏好向量</p>
+                </div>
+                <div class="workflow-step">
+                    <div class="step-number">4</div>
+                    <h4>推荐生成</h4>
+                    <p>多算法并行计算，生成个性化推荐</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 页脚 -->
+        <footer>
+            <p>🌿 智慧旅游推荐系统 | 基于 Python + Flask + 机器学习 | © 2026</p>
+            <p style="margin-top: 8px;">数据来源：携程、马蜂窝 | 课程设计作品</p>
+        </footer>
+    </div>
+</body>
+</html>
